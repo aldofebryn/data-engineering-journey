@@ -1,0 +1,12 @@
+# Kredensial & Config Rahasia
+.env
+
+# File Log & Sementara
+*.log
+temp/
+*.db
+*.sqlite*
+*.parquet
+.venv/
+__pycache__/
+
